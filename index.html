@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Health Portfolio</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    /* Glassmorphism */
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    /* Scroll Bar */
+    #progressBar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: #22c55e;
+      width: 0%;
+      z-index: 9999;
+    }
+  </style>
+</head>
+
+<body class="bg-[#0f0f0f] text-gray-300">
+
+<!-- SCROLL PROGRESS -->
+<div id="progressBar"></div>
+
+<!-- NAV -->
+<nav class="fixed w-full bg-[#0f0f0f]/80 backdrop-blur border-b border-gray-800 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-white font-bold">Portfolio</h1>
+
+    <div class="hidden md:flex space-x-6">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <button id="menuBtn" class="md:hidden text-white">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="hidden flex flex-col bg-[#1a1a1a] p-4 space-y-4 md:hidden">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center text-center px-6">
+  <div data-aos="fade-up">
+    <h1 class="text-4xl md:text-6xl text-white font-bold mb-4">
+      MILLICENT WANGUI
+    </h1>
+
+    <!-- Typing Text -->
+    <p class="text-gray-400 text-lg mb-6">
+      <span id="typing"></span>
+    </p>
+
+    <div class="flex justify-center gap-4">
+      <a href="#contact" class="bg-green-500 px-6 py-3 rounded-xl text-black font-semibold">
+        Contact Me
+      </a>
+      <a href="assets/cv.pdf" class="border border-gray-600 px-6 py-3 rounded-xl">
+        Download CV
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="py-16 text-center">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-6">
+
+    <div class="glass p-6 rounded-2xl" data-aos="zoom-in">
+      <h2 class="text-4xl text-green-400 counter" data-target="5">0</h2>
+      <p>Projects Completed</p>
+    </div>
+
+    <div class="glass p-6 rounded-2xl" data-aos="zoom-in" data-aos-delay="100">
+      <h2 class="text-4xl text-green-400 counter" data-target="200">0</h2>
+      <p>People Reached</p>
+    </div>
+
+    <div class="glass p-6 rounded-2xl" data-aos="zoom-in" data-aos-delay="200">
+      <h2 class="text-4xl text-green-400 counter" data-target="3">0</h2>
+      <p>Field Experience</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6 text-center">
+  <div class="max-w-4xl mx-auto glass p-8 rounded-2xl" data-aos="fade-up">
+    <h2 class="text-3xl text-white mb-6">About Me</h2>
+    <p>
+      Passionate Public Health professional focused on improving community health through
+      research, outreach, and education.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-20 px-6">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl text-white mb-10" data-aos="fade-up">Skills</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass p-6 rounded-2xl" data-aos="fade-up">
+        <h3 class="text-green-400">Technical</h3>
+        <p>SPSS, Excel, Data Analysis</p>
+      </div>
+
+      <div class="glass p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="text-green-400">Field</h3>
+        <p>Community Outreach, Surveys</p>
+      </div>
+
+      <div class="glass p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="text-green-400">Soft Skills</h3>
+        <p>Communication, Teamwork</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-20 px-6 text-center">
+  <h2 class="text-3xl text-white mb-10" data-aos="fade-up">Projects</h2>
+
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-6">
+    <div class="glass p-6 rounded-2xl" data-aos="fade-up">
+      <h3 class="text-white">Malaria Campaign</h3>
+      <p class="text-gray-400">Community awareness program.</p>
+    </div>
+
+    <div class="glass p-6 rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+      <h3 class="text-white">Sanitation Study</h3>
+      <p class="text-gray-400">Urban hygiene research.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 px-6 text-center">
+  <h2 class="text-3xl text-white mb-6" data-aos="fade-up">Contact</h2>
+
+  <form name="contact" method="POST" data-netlify="true" class="max-w-xl mx-auto space-y-4 glass p-6 rounded-2xl" data-aos="fade-up">
+    <input type="hidden" name="form-name" value="contact">
+
+    <input type="text" name="name" placeholder="Your Name" required class="w-full p-3 bg-transparent border border-gray-700 rounded">
+    <input type="email" name="email" placeholder="Your Email" required class="w-full p-3 bg-transparent border border-gray-700 rounded">
+    <textarea name="message" placeholder="Message" required class="w-full p-3 bg-transparent border border-gray-700 rounded"></textarea>
+
+    <button class="bg-green-500 px-6 py-3 rounded text-black font-semibold">
+      Send Message
+    </button>
+  </form>
+</section>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/254759816854"
+   class="fixed bottom-6 right-6 bg-green-500 p-4 rounded-full shadow-lg">
+   <i class="fab fa-whatsapp text-black text-xl"></i>
+</a>
+
+<!-- FOOTER -->
+<footer class="text-center py-6 text-gray-500">
+  © 2026 Portfolio. All rights reserved. | Designed by Millicent Wangui
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init();
+
+// Mobile Menu
+menuBtn.onclick = () => mobileMenu.classList.toggle('hidden');
+
+// Scroll Progress
+window.onscroll = () => {
+  let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+  let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  document.getElementById("progressBar").style.width = (winScroll / height) * 100 + "%";
+};
+
+// Counter
+document.querySelectorAll('.counter').forEach(counter => {
+  let update = () => {
+    let target = +counter.getAttribute('data-target');
+    let count = +counter.innerText;
+    let inc = target / 100;
+
+    if (count < target) {
+      counter.innerText = Math.ceil(count + inc);
+      setTimeout(update, 20);
+    } else {
+      counter.innerText = target;
+    }
+  };
+  update();
+});
+
+// Typing Animation
+const texts = [
+  "Public Health Graduate",
+  "Focused on Community Impact",
+  "Driven by Data & Research"
+];
+
+let i = 0, j = 0, currentText = "", isDeleting = false;
+
+function type() {
+  currentText = texts[i];
+  
+  if (!isDeleting) {
+    document.getElementById("typing").textContent = currentText.substring(0, j++);
+    if (j > currentText.length) {
+      isDeleting = true;
+      setTimeout(type, 1000);
+      return;
+    }
+  } else {
+    document.getElementById("typing").textContent = currentText.substring(0, j--);
+    if (j === 0) {
+      isDeleting = false;
+      i = (i + 1) % texts.length;
+    }
+  }
+
+  setTimeout(type, isDeleting ? 50 : 100);
+}
+
+type();
+</script>
+
+</body>
+</html>
